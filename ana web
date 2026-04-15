@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Pribadi</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f8;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            max-width: 600px;
+            margin: 40px auto;
+            background: #ffffff;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        h1 {
+            text-align: center;
+            color: #333;
+        }
+        .profile {
+            text-align: center;
+        }
+        .profile img {
+            width: 120px;
+            border-radius: 50%;
+            margin-bottom: 10px;
+        }
+        table {
+            width: 100%;
+            margin-top: 20px;
+            border-collapse: collapse;
+        }
+        td {
+            padding: 10px;
+            border-bottom: 1px solid #ddd;
+        }
+        td:first-child {
+            font-weight: bold;
+            width: 40%;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Data Pribadi</h1>
+
+    <div class="profile">
+        <img src="https://via.placeholder.com/120" alt="Foto Profil">
+        <h2>Nama Lengkap</h2>
+    </div>
+
+    <table>
+        <tr>
+            <td>Nama Lengkap</td>
+            <td>Sasi kirana</td>
+        </tr>
+        <tr>
+            <td>Tempat, Tanggal Lahir</td>
+            <td>Pekanbaru, 1 Januari 2009</td>
+        </tr>
+        <tr>
+            <td>Jenis Kelamin</td>
+            <td>Perempuan</td>
+        </tr>
+        <tr>
+            <td>Alamat</td>
+            <td>Jadirejo, Riau</td>
+        </tr>
+        <tr>
+            <td>Email</td>
+            <td>email@example.com</td>
+        </tr>
+        <tr>
+            <td>No. HP</td>
+            <td>081234567890</td>
+        </tr>
+        <tr>
+            <td>Hobi</td>
+            <td>Membaca, Olahraga</td>
+        </tr>
+    </table>
+</div>
+
+</body>
+</html>
